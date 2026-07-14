@@ -12,13 +12,13 @@ target/
 .classpath
 .settings/
 
-# OS-generated files ignored because they are unrelated to the project.
-.DS_Store
-Thumbs.db
-
 # Local environment files ignored because they can contain secrets.
 *.env
 .env.local
+
+# OS-generated files ignored because they are unrelated to the project.
+.DS_Store
+Thumbs.db
 
 # Runtime logs ignored because they are generated while services run.
 *.log

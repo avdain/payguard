@@ -254,23 +254,6 @@ This makes it easier to understand how incoming requests move through the applic
 
 ---
 
-## Project Status
-
-Current progress:
-
-- [x] Repository structure created
-- [x] Multi-module Maven setup
-- [x] Initial service layout
-- [x] User service foundation
-- [ ] Payment processing implementation
-- [ ] Fraud scoring workflow
-- [ ] Notification workflows
-- [ ] Reconciliation logic
-- [ ] Full integration testing
-- [ ] Production deployment setup
-
----
-
 ## License
 
 This project is licensed under the MIT License.
@@ -281,7 +264,9 @@ See the [LICENSE](LICENSE) file for details.
 
 ## Author
 
-**Mikail Bagmaci**
+**Mikail Bagmaci**  
+Software Engineer  
+[LinkedIn](https://www.linkedin.com/in/mikailb/)
 
 ---
 

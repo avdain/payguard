@@ -1,0 +1,25 @@
+# Java build outputs ignored after Maven compiles modules.
+target/
+*.class
+*.jar
+*.war
+
+# Local IDE metadata ignored to keep workspaces machine-specific.
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS-generated files ignored because they are unrelated to the project.
+.DS_Store
+Thumbs.db
+
+# Local environment files ignored because they can contain secrets.
+*.env
+.env.local
+
+# Runtime logs ignored because they are generated while services run.
+*.log
+logs/

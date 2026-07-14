@@ -1,0 +1,43 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: user-service
+
+  # Database connection used by user-service persistence.
+  datasource:
+    url: jdbc:postgresql://localhost:5433/payguard_users
+    username: payguard
+    password: payguard_secret
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+  # Kafka bootstrap settings used to publish user lifecycle events.
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+
+# JWT signing settings used by login and request authentication.
+jwt:
+  secret: payguard-jwt-secret-key-that-is-at-least-256-bits-long-for-hmac-sha256
+  expiration: 86400000  # Token lifetime used when issuing login responses.
+
+
+
+# Actuator exposure used for local service health checks.
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

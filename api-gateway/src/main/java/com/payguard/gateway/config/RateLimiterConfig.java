@@ -11,6 +11,7 @@ public class RateLimiterConfig {
     /**
      * Resolves the rate-limit key from authenticated merchant identity, or IP for public endpoints.
      */
+
     @Bean
     public KeyResolver merchantKeyResolver() {
         return exchange -> {

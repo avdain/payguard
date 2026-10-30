@@ -51,7 +51,7 @@ public class FraudController {
     /**
      * Returns model metadata used by health and diagnostics checks.
      */
-    @GetMapping("/model/health")
+    @GetMapping("/model/health/")
     public ResponseEntity<Map<String, Object>> modelHealth() {
         return ResponseEntity.ok(Map.of(
                 "status", "UP",
